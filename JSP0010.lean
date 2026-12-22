@@ -13,7 +13,7 @@ equivalent standard formulations (`lt_constant_mul` and `quality`), matching
 namespace JSP0010
 
 /-- The radical of `n`: product of distinct prime factors of `n`. -/
-def radical (n : ℕ) : ℕ := n.primeFactors.prod id
+noncomputable def radical (n : ℕ) : ℕ := n.primeFactors.prod id
 
 /-- Quality `q(a, b, c) = log c / log rad(abc)`. -/
 noncomputable def quality (a b c : ℕ) : ℝ :=
