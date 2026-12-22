@@ -1,0 +1,4 @@
+'Submission.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP0010.abc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP0010.abc_lt_constant_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP0010.abc_quality' depends on axioms: [propext, Classical.choice, Quot.sound]
