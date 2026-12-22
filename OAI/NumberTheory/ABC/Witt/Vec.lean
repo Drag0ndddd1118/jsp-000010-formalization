@@ -2,7 +2,7 @@ module
 
 public import Mathlib.RingTheory.WittVector.Truncated
 public import Mathlib.RingTheory.WittVector.Teichmuller
-import Mathlib.Algebra.Ring.TransferInstance
+public import Mathlib.Algebra.Ring.TransferInstance
 
 /-!
 # A wrapper around truncated Witt vectors
